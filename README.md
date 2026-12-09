@@ -13,6 +13,16 @@
 - **저장:** 대화, 활동, 사용량, 환경 설정을 브라우저 `localStorage`에 보관
 - **반응형 UI:** 데스크톱·태블릿·모바일 레이아웃 지원
 
+## 발표 자료
+
+실제 앱 화면 캡처를 포함한 WHAT · WHY · WHEN 프로젝트 소개 슬라이드는 `presentation/`에 있습니다. 발표 중에는 화살표 키, 화면 버튼 또는 모바일 스와이프로 이동할 수 있습니다.
+
+- 로컬 미리보기: `presentation/index.html`을 열거나 개발 서버에서 `/presentation/`으로 이동
+- GitHub Pages: [프로젝트 발표 자료](https://seop0514.github.io/aether-ai-command-center/)
+- 대시보드 미리보기: [AETHER 앱](https://seop0514.github.io/aether-ai-command-center/app/)
+
+GitHub Pages는 정적 호스팅이므로 앱 미리보기는 로컬 데모 모드로 동작합니다. Gemini/OpenAI 연결에는 별도로 실행·배포한 API 서버가 필요합니다.
+
 샘플 지표와 이벤트는 실제 AI 제공자 사용량과 구분해 표시합니다. API 키가 설정되지 않은 경우 AI 비서는 외부 서비스에 요청을 보내지 않는 로컬 데모 모드로 동작합니다.
 
 ## 기술 스택

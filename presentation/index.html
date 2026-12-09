@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b14" />
+    <meta name="description" content="AETHER AI 통합 관제 센터 프로젝트 소개 — 무엇을 만들었고, 왜 필요한지, 언제 쓰는지 살펴봅니다." />
+    <title>AETHER — 프로젝트 소개</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="grid-texture"></div>
+
+    <header class="presentation-header">
+      <a class="wordmark" href="#slide-1" aria-label="AETHER 첫 장으로">
+        <span class="wordmark-orbit">A</span>
+        <span>AETHER<small>AI 통합 관제 센터</small></span>
+      </a>
+      <div class="header-center"><span class="header-kicker">프로젝트 소개</span><span class="header-divider"></span><span id="chapter-label">WHAT · WHY · WHEN</span></div>
+      <a class="header-link" href="https://github.com/seop0514/aether-ai-command-center" target="_blank" rel="noreferrer">
+        GitHub 저장소 <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main class="stage" id="presentation" aria-label="AETHER 프로젝트 발표 자료">
+      <section class="slide slide-cover is-active" id="slide-1" data-chapter="시작하며" aria-hidden="false">
+        <div class="cover-copy reveal">
+          <div class="eyebrow"><i></i> AI 통합 관제 센터 <span>·</span> 프로젝트 소개</div>
+          <p class="cover-overline">AI 업무의 흐름을</p>
+          <h1>한곳에서<br /><em>읽다.</em></h1>
+          <p class="cover-description">여러 AI 작업을 한눈에 파악하고, 대화부터 분석까지 이어주는 프리미엄 관제 대시보드.</p>
+          <div class="cover-actions">
+            <button class="primary-button" data-next>프로젝트 살펴보기 <span aria-hidden="true">→</span></button>
+            <span class="cover-meta">WHAT <i>·</i> WHY <i>·</i> WHEN</span>
+          </div>
+          <div class="cover-footnote"><span class="pulse-dot"></span> React · TypeScript · Gemini / OpenAI 선택 연결</div>
+        </div>
+        <div class="cover-visual reveal reveal-delay">
+          <div class="window-frame hero-window">
+            <div class="window-chrome"><span></span><span></span><span></span><small>AETHER / 대시보드</small></div>
+            <img src="assets/dashboard-overview.jpg" alt="AETHER 대시보드 실제 화면" />
+          </div>
+          <div class="floating-chip chip-usage"><span class="chip-icon">✦</span><span><small>AI 작업 공간</small><strong>모든 흐름을 한눈에</strong></span></div>
+          <div class="floating-chip chip-status"><i></i> 로컬 데모 준비 완료</div>
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        </div>
+      </section>
+
+      <section class="slide slide-what" id="slide-2" data-chapter="WHAT · 무엇을 만들었나" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">01 / WHAT</span>
+          <h2>AETHER는 <em>무엇인가?</em></h2>
+          <p>AI 기능을 모아둔 화면을 넘어, 사용·기록·분석을 연결하는 개인용 AI 관제 센터입니다.</p>
+        </div>
+        <div class="what-layout">
+          <div class="pillar-stack reveal">
+            <article class="pillar-card"><span class="pillar-number">01</span><div><h3>한눈에 파악</h3><p>요청, 토큰, 예상 비용과 최근 활동을 한 화면에서 확인합니다.</p></div><span class="pillar-icon">◉</span></article>
+            <article class="pillar-card"><span class="pillar-number">02</span><div><h3>대화하며 실행</h3><p>AI 비서와 아이디어를 나누고 대화 기록을 이어갑니다.</p></div><span class="pillar-icon">✳</span></article>
+            <article class="pillar-card"><span class="pillar-number">03</span><div><h3>흐름을 분석</h3><p>활동 기록과 차트로 무엇을 했고 어떻게 쓰는지 이해합니다.</p></div><span class="pillar-icon">⌁</span></article>
+          </div>
+          <div class="what-image reveal reveal-delay">
+            <div class="image-caption"><span>실제 앱 화면</span><span>01 — OVERVIEW</span></div>
+            <div class="window-frame"><div class="window-chrome"><span></span><span></span><span></span><small>명령 센터</small></div><img src="assets/dashboard-overview.jpg" alt="요청·토큰 요약이 보이는 실제 대시보드" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-why" id="slide-3" data-chapter="WHY · 왜 필요한가" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">02 / WHY</span>
+          <h2>AI가 많아질수록,<br /><em>맥락은 흩어집니다.</em></h2>
+          <p>도구가 늘어나는 것만으로는 업무 흐름이 좋아지지 않습니다.</p>
+        </div>
+        <div class="why-board reveal reveal-delay">
+          <div class="fragment-zone">
+            <span class="zone-label">기존 방식 <i>· 따로 흩어진 정보</i></span>
+            <div class="fragment fragment-chat"><span>대화</span><b>어느 곳에?</b></div>
+            <div class="fragment fragment-chart"><span>사용량</span><b>얼마나 썼지?</b></div>
+            <div class="fragment fragment-log"><span>기록</span><b>무엇을 했더라?</b></div>
+            <div class="fragment fragment-cost"><span>비용</span><b>어디서 확인?</b></div>
+          </div>
+          <div class="flow-arrow"><span></span><b>정리</b><span></span></div>
+          <div class="unified-zone">
+            <span class="zone-label">AETHER와 함께 <i>· 한곳에서 연결</i></span>
+            <div class="unified-core"><div class="core-glow">A</div><strong>AI 관제 센터</strong><small>대화 · 사용량 · 활동 · 분석</small></div>
+            <div class="unified-caption"><i></i> 한눈에 보고, 필요한 일에 집중</div>
+          </div>
+        </div>
+        <div class="why-takeaway reveal"><span class="takeaway-mark">↗</span><strong>핵심 가치</strong><span>AI를 더 많이 쓰게 하는 것이 아니라, <b>더 잘 파악하고 이어서 쓰도록</b> 돕습니다.</span></div>
+      </section>
+
+      <section class="slide slide-when" id="slide-4" data-chapter="WHEN · 언제 사용하는가" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">03 / WHEN</span>
+          <h2>업무의 세 순간에<br /><em>AETHER를 엽니다.</em></h2>
+          <p>시작 전 계획부터 실행 중 대화, 마무리 분석까지 하나의 흐름으로.</p>
+        </div>
+        <div class="timeline reveal reveal-delay">
+          <div class="timeline-line"><span></span><span></span><span></span></div>
+          <article class="time-card">
+            <div class="time-top"><span>01</span><span class="time-icon">◷</span></div>
+            <span class="time-label">업무 시작 전</span><h3>현황을 확인합니다</h3>
+            <p>최근 작업과 사용량을 보고 오늘 집중할 일을 정합니다.</p>
+            <div class="time-example">“오늘은 무엇부터 시작할까?”</div>
+          </article>
+          <article class="time-card time-card-featured">
+            <div class="time-top"><span>02</span><span class="time-icon">✳</span></div>
+            <span class="time-label">업무 진행 중</span><h3>AI와 함께 풀어갑니다</h3>
+            <p>아이디어를 묻고, 필요한 AI 제공자를 선택해 대화를 이어갑니다.</p>
+            <div class="time-example">“이 자료에서 핵심을 찾아줘.”</div>
+          </article>
+          <article class="time-card">
+            <div class="time-top"><span>03</span><span class="time-icon">⌁</span></div>
+            <span class="time-label">업무 마무리 후</span><h3>결과를 되짚습니다</h3>
+            <p>활동 기록과 분석 차트로 무엇을 했고 어떻게 사용했는지 살펴봅니다.</p>
+            <div class="time-example">“이번 주 사용 흐름은 어땠지?”</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="slide slide-overview" id="slide-5" data-chapter="PRODUCT · 한눈에 보는 현황" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">04 / 제품 둘러보기</span>
+          <h2>첫 화면에서,<br /><em>오늘의 흐름을 읽습니다.</em></h2>
+          <p>총량 지표와 최근 활동을 함께 보여줘 다음 행동으로 이어집니다.</p>
+        </div>
+        <div class="tour-layout reveal reveal-delay">
+          <div class="tour-screen">
+            <div class="image-caption"><span>실제 앱 화면 · 데모 지표</span><span>대시보드</span></div>
+            <div class="window-frame"><div class="window-chrome"><span></span><span></span><span></span><small>대시보드</small></div><img src="assets/dashboard-overview.jpg" alt="실제 AETHER 대시보드와 요약 지표" /></div>
+          </div>
+          <div class="tour-points">
+            <div class="tour-point"><span class="point-icon point-blue">01</span><div><strong>요약 지표</strong><small>요청·토큰·비용·세션</small></div></div>
+            <div class="tour-point"><span class="point-icon point-purple">02</span><div><strong>사용량 추이</strong><small>최근 7일 기준 차트</small></div></div>
+            <div class="tour-point"><span class="point-icon point-green">03</span><div><strong>최근 활동</strong><small>성공·실패·실행 상태</small></div></div>
+            <div class="sample-note"><i></i><span><b>샘플은 샘플이라고 표시합니다.</b><br />기본 지표는 예시 데이터이며, 실제 API 사용량인 것처럼 보이지 않게 구분합니다.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-ai" id="slide-6" data-chapter="HOW · AI 연결 방식" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">05 / AI 연결 방식</span>
+          <h2>원하는 AI를 고르고,<br /><em>안전한 경로로 연결합니다.</em></h2>
+          <p>키는 브라우저에 두지 않습니다. 서버가 제공자 API를 대신 호출합니다.</p>
+        </div>
+        <div class="ai-layout">
+          <div class="ai-flow reveal">
+            <div class="flow-node flow-browser"><span class="node-symbol">A</span><strong>AETHER</strong><small>대화 입력 · 기록 저장</small></div>
+            <div class="connector"><span></span><i>메시지</i><span></span></div>
+            <div class="flow-node flow-server"><span class="node-symbol">⌘</span><strong>보안 API 서버</strong><small>키 보관 · 요청 검증</small></div>
+            <div class="connector"><span></span><i>선택한 제공자</i><span></span></div>
+            <div class="provider-pair">
+              <div class="provider-node"><b>✦</b><strong>Gemini</strong><small>Google AI</small></div>
+              <div class="provider-node"><b>◉</b><strong>OpenAI</strong><small>OpenAI API</small></div>
+            </div>
+            <div class="demo-node"><span class="demo-node-dot"></span><span><b>키가 없으면?</b> 로컬 데모 응답으로 계속 사용</span></div>
+          </div>
+          <div class="ai-proof reveal reveal-delay">
+            <div class="image-caption"><span>실제 앱 화면</span><span>AI 비서</span></div>
+            <div class="window-frame"><div class="window-chrome"><span></span><span></span><span></span><small>AI 비서</small></div><img src="assets/ai-assistant.jpg" alt="빠른 질문과 로컬 데모 상태가 표시된 실제 AI 비서 화면" /></div>
+            <div class="security-note"><span>♢</span> API 키는 서버 환경 변수에서만 관리합니다.</div>
+            <div class="security-note static-host-note"><span>↗</span> GitHub Pages는 정적 데모이며 실제 API 호출에는 별도 서버가 필요합니다.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-activity" id="slide-7" data-chapter="HOW · 활동 기록" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">06 / TRACEABILITY</span>
+          <h2>무슨 일이 있었는지,<br /><em>기록으로 확인합니다.</em></h2>
+          <p>검색과 필터로 작업을 찾고, 샘플 이벤트와 내 활동을 구별합니다.</p>
+        </div>
+        <div class="activity-layout">
+          <div class="activity-screen reveal">
+            <div class="image-caption"><span>실제 앱 화면 · 샘플 이벤트 표시</span><span>활동 기록</span></div>
+            <div class="window-frame"><div class="window-chrome"><span></span><span></span><span></span><small>활동 기록</small></div><img src="assets/activity-logs.jpg" alt="검색, 상태 필터와 활동 출처가 보이는 실제 활동 기록 화면" /></div>
+          </div>
+          <div class="activity-benefits reveal reveal-delay">
+            <div class="benefit-row"><span class="benefit-check">✓</span><div><strong>찾기</strong><small>검색어와 유형·상태 필터</small></div></div>
+            <div class="benefit-row"><span class="benefit-check">✓</span><div><strong>이해하기</strong><small>상세 설명과 실행 시각</small></div></div>
+            <div class="benefit-row"><span class="benefit-check">✓</span><div><strong>구분하기</strong><small>실제 사용자 활동과 샘플</small></div></div>
+            <div class="mini-stat"><span>기록은</span><b>찾을 수 있을 때</b><span>비로소 유용합니다.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-analytics" id="slide-8" data-chapter="HOW · 분석과 인사이트" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">07 / INSIGHT</span>
+          <h2>숫자를 보여주는 데서<br /><em>다음 결정을 돕는 데까지.</em></h2>
+          <p>기간을 바꿔 요청량, 토큰, 성공률과 사용 항목을 비교합니다.</p>
+        </div>
+        <div class="analytics-layout">
+          <div class="analytics-points reveal">
+            <div class="analytics-metric"><span class="metric-swatch swatch-blue"></span><div><strong>요청량</strong><small>날짜별 사용 흐름</small></div></div>
+            <div class="analytics-metric"><span class="metric-swatch swatch-purple"></span><div><strong>토큰</strong><small>사용 규모 파악</small></div></div>
+            <div class="analytics-metric"><span class="metric-swatch swatch-green"></span><div><strong>성공률</strong><small>응답 결과 점검</small></div></div>
+            <div class="range-pill">최근 7일 <span>·</span> 30일 <span>·</span> 90일</div>
+          </div>
+          <div class="analytics-screen reveal reveal-delay">
+            <div class="image-caption"><span>실제 앱 화면 · 샘플 출처 명시</span><span>분석</span></div>
+            <div class="window-frame"><div class="window-chrome"><span></span><span></span><span></span><small>분석</small></div><img src="assets/analytics.jpg" alt="일별 요청, 토큰 사용량과 성공률 차트가 보이는 실제 분석 화면" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-privacy" id="slide-9" data-chapter="TRUST · 신뢰와 설정" aria-hidden="true">
+        <div class="slide-intro reveal">
+          <span class="chapter-index">08 / TRUST</span>
+          <h2>직접 관리하고,<br /><em>필요하면 비웁니다.</em></h2>
+          <p>개인 설정과 로컬 데이터를 사용자가 직접 제어할 수 있습니다.</p>
+        </div>
+        <div class="privacy-layout">
+          <div class="privacy-screen reveal">
+            <div class="image-caption"><span>실제 앱 화면</span><span>설정</span></div>
+            <div class="window-frame"><div class="window-chrome"><span></span><span></span><span></span><small>설정</small></div><img src="assets/settings-providers.jpg" alt="프로필, 환경 설정과 API 제공자 연결 상태가 보이는 실제 설정 화면" /></div>
+          </div>
+          <div class="privacy-cards reveal reveal-delay">
+            <article><span class="privacy-icon">◈</span><strong>로컬 저장</strong><p>대화·활동·설정은 브라우저에 보관</p></article>
+            <article><span class="privacy-icon">⌘</span><strong>키 보호</strong><p>API 키는 서버에만 저장하고 프런트엔드에 노출하지 않음</p></article>
+            <article><span class="privacy-icon">↺</span><strong>사용자 제어</strong><p>샘플 복원 또는 모든 데이터 삭제</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-finale" id="slide-10" data-chapter="NEXT · 직접 살펴보기" aria-hidden="true">
+        <div class="finale-glow"></div>
+        <div class="finale-copy reveal">
+          <span class="chapter-index">09 / 직접 살펴보기</span>
+          <div class="finale-orbit"><span>A</span></div>
+          <h2>이제, 직접<br /><em>경험해 보세요.</em></h2>
+          <p>AETHER는 한 화면에서 시작해 대화와 분석으로 이어지는 AI 업무 공간입니다.</p>
+          <div class="final-actions">
+            <a class="primary-button" id="app-link" href="../">대시보드 열기 <span aria-hidden="true">↗</span></a>
+            <a class="secondary-button" href="https://github.com/seop0514/aether-ai-command-center" target="_blank" rel="noreferrer">소스 코드 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="final-note"><span class="pulse-dot"></span> 로컬 데모로 바로 시작 · API 키는 필요할 때 서버에 설정</div>
+        </div>
+        <div class="finale-side reveal reveal-delay">
+          <div class="final-summary"><span>WHAT</span><p>AI 업무를<br />한곳에 모으다.</p></div>
+          <div class="summary-line"></div>
+          <div class="final-summary"><span>WHY</span><p>흩어진 맥락을<br />다시 연결하다.</p></div>
+          <div class="summary-line"></div>
+          <div class="final-summary"><span>WHEN</span><p>시작 전, 진행 중,<br />마무리할 때.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="presentation-controls" aria-label="슬라이드 탐색">
+      <div class="control-side control-side-left"><span id="slide-counter">01</span><span class="counter-divider">/</span><span id="slide-total">10</span><span class="keyboard-hint">← → 키로 이동</span></div>
+      <nav class="slide-dots" id="slide-dots" aria-label="슬라이드 선택"></nav>
+      <div class="control-side control-side-right">
+        <button class="nav-button" id="prev-button" type="button" aria-label="이전 슬라이드">←</button>
+        <button class="nav-button nav-next" id="next-button" type="button" aria-label="다음 슬라이드">→</button>
+      </div>
+    </footer>
+
+    <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+    <script src="deck.js"></script>
+  </body>
+</html>

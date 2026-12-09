@@ -7,6 +7,7 @@ import { useAppStore } from "../store/appStore";
 import type { UserSettings } from "../types";
 
 export function Settings() {
+  const staticPreview = import.meta.env.VITE_API_ENABLED === "false";
   const settings = useAppStore((state) => state.settings);
   const updateSettings = useAppStore((state) => state.updateSettings);
   const addLog = useAppStore((state) => state.addLog);
@@ -117,12 +118,19 @@ export function Settings() {
                 error={providerStatusError}
               />
             </div>
-            <div className="provider-setup">
-              <div className="provider-setup-title"><KeyRound size={14} /> API 키 설정 방법</div>
-              <p>프로젝트 루트의 <code>.env.example</code>을 <code>.env</code>로 복사한 뒤, 아래 키를 입력하고 서버를 다시 시작하세요.</p>
-              <pre><code>GEMINI_API_KEY=내_Gemini_API_키{"\n"}OPENAI_API_KEY=내_OpenAI_API_키</code></pre>
-              <small>키는 서버에서만 사용됩니다. 프런트엔드 코드에 넣거나 저장소에 올리지 마세요.</small>
-            </div>
+            {staticPreview ? (
+              <div className="provider-setup provider-static-note">
+                <div className="provider-setup-title"><KeyRound size={14} /> 정적 미리보기 안내</div>
+                <p>GitHub Pages에는 API 서버가 포함되지 않아 로컬 데모 모드로만 동작합니다. Gemini와 OpenAI를 사용하려면 프로젝트를 내려받아 API 서버와 함께 실행하세요.</p>
+              </div>
+            ) : (
+              <div className="provider-setup">
+                <div className="provider-setup-title"><KeyRound size={14} /> API 키 설정 방법</div>
+                <p>프로젝트 루트의 <code>.env.example</code>을 <code>.env</code>로 복사한 뒤, 아래 키를 입력하고 서버를 다시 시작하세요.</p>
+                <pre><code>GEMINI_API_KEY=내_Gemini_API_키{"\n"}OPENAI_API_KEY=내_OpenAI_API_키</code></pre>
+                <small>키는 서버에서만 사용됩니다. 프런트엔드 코드에 넣거나 저장소에 올리지 마세요.</small>
+              </div>
+            )}
           </section>
         </div>
         <aside className="settings-side-column">

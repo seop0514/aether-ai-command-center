@@ -25,6 +25,7 @@ const fallbackAvailability: ProviderAvailability = {
 };
 
 export async function getAIProviderAvailability(): Promise<ProviderAvailability> {
+  if (import.meta.env.VITE_API_ENABLED === "false") return fallbackAvailability;
   let response: Response;
   try {
     response = await fetch("/api/config");
@@ -38,6 +39,9 @@ export async function getAIProviderAvailability(): Promise<ProviderAvailability>
 
 export async function sendAIMessage(request: AIRequest): Promise<AIResponse> {
   if (request.provider !== "demo") {
+    if (import.meta.env.VITE_API_ENABLED === "false") {
+      throw new Error("이 정적 미리보기에서는 외부 AI 연결을 사용할 수 없습니다. 로컬 API 서버를 실행해 주세요.");
+    }
     let response: Response;
     try {
       response = await fetch("/api/chat", {
